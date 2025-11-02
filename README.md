@@ -10,35 +10,33 @@
 
 <p>
 I’m a dedicated <strong>ALX Backend Learner</strong> passionate about building scalable, secure, and efficient backend systems.  
-I started my journey in <strong>software engineering</strong> because [insert what inspired you — e.g., “I’ve always been fascinated by how technology solves real-world problems”].  
+I started my journey in <strong>software engineering</strong> “I’ve always been fascinated by how technology solves real-world problems”
 
 My passion lies in “creating robust APIs and clean backend logic that power user-friendly applications”.  
 I’m inspired by “innovators who use technology to drive change and impact communities positively”.
 </p>
 
----
 
-## 🎯 Vision & Goals
+🎯 Vision & Goals
 
 <p>
-My aim is to <strong>[insert your vision — e.g., ‘become a skilled backend engineer contributing to impactful global tech projects’]</strong>.  
-That’s why I love working on <strong>[insert project types — e.g., ‘Django REST APIs, automation tools, and data-driven applications’]</strong>.
+My aim is to <strong>‘become a skilled backend engineer contributing to impactful global tech projects’</strong>.  
+That’s why I love working on <strong>‘Django REST APIs, automation tools, and data-driven applications’</strong>.
 </p>
 
 ---
 
-## 🧠 Tech Stack
+🧠 Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,django,html,css,js,git,github,sqlite,postgresql" alt="Tech Stack" />
 </p>
 
----
 
-## 💼 Featured Projects
+# 💼 Featured Projects
 
 | Project | Description | Tech Used | Links |
-|----------|--------------|-----------|--------|
+
 | 🛍️ **E-Commerce Store** | A Django-powered online store with authentication, cart & payment integration. | Django, SQLite | [GitHub Repo](#) • [Live Demo](#) |
 | 📚 **Library Management System** | A web app for managing book records and users efficiently. | Python, Django | [GitHub Repo](#) • [Live Demo](#) |
 | ☁️ **Weather App** | Fetches real-time weather data using APIs. | JavaScript, HTML, CSS | [GitHub Repo](#) • [Live Demo](#) |
